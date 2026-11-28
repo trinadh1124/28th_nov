@@ -1,8 +1,5 @@
 {
-  "medians": {
-    "total_charges": 1322.55,
-    "total_vs_expected": 0.9945612503399218
-  },
+  "medians": {},
   "feature_cols": [
     "gender",
     "senior_citizen",
